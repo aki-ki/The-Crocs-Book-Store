@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+    <script src="script.js" defer></script>
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crocs Bookstore</title>
+</head>
+<body>
+    <p id="crocsLogoPara">
+    <img id="crocsLogo" src="img/logo.png" alt=""></p>
+    <h1>The Crocs Bookstore</h1>
+    <h2>Inventory tracker</h2>
+    
+<!-- Book inventory -->
+    <h3>Book inventory: <span class="titles">Total Titles:  <span id="totalTitles"></span> </span> <span class="titles">Total Books: <span id="totalBooks"> </span> </span> </h3>
+    <input onchange="searchInventory()" id="searchAllBooks" placeholder="Search for books..." type="text">
+    <div id="bookInventory"> 
+    </div>
+
+<!-- Low Stock alerts/titles -->
+    <h3>Low stock titles:</h3>
+    <input onchange="searchLowStock()" id="searchLowStock" placeholder="Search for books..." type="text">
+    <div id="lowStockTitles">
+    </div>
+    </html>
+
+<!-- Add new Titles -->
+    <h3>Add new titles:</h3>
+    <div id="addNewTitles">
+    <div id="leftColumn">
+        <h3>Title</h3>
+        <h3>Author</h3>
+        <h3>Genre</h3>
+        <h3>Quantity</h3>
+
+    </div>
+    <div id="rightColumn">
+        <input id="newBookTitle" placeholder = "New book title..." type="text" >
+        <p></p>
+        <input id="newBookAuthor" placeholder = "New book author..."  type="text">
+        <p></p>
+        <input id="newBookGenre" placeholder = "New book genre..."  type="=text">
+        <p></p>
+        <input id="newBookQuantity" placeholder = "New book quantity..."  type="int">
+    
+    </div>
+    <div id="righterColumn">
+    <button id="addTitleButton" onclick="addNewTitles()">Add Title</button></div>
+    <div id="rightestColumn">
+    <img id="crocsLogo2" src="img/logo.png" alt="">
+    </div>
+    </div>
+</body>
